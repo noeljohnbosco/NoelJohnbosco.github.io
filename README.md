@@ -1,8 +1,8 @@
-# NoelJohnbosco.github.io
+# noeljohnbosco.github.io
 
 Noel Johnbosco's hardware portfolio: flight hardware, test-stand DAQs and embedded systems.
 
-**Live:** https://noeljb2.github.io/NoelJohnbosco.github.io/
+**Live:** https://noeljohnbosco.github.io/
 
 ## What's on the page
 
@@ -25,7 +25,7 @@ The page works on touch devices, keyboard only, and with reduced motion turned o
 
 ```
 index.html            single page
-404.html              GitHub Pages "not found" page (links use the /NoelJohnbosco.github.io/ base)
+404.html              GitHub Pages "not found" page
 assets/css/site.css   design system and layout
 assets/js/            ES modules, no build step
   main.js             smooth scroll, reveals, nav, work-index preview, feature steps, lazy module loading
